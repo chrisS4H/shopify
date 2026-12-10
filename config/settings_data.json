@@ -153,7 +153,7 @@
           "header_style": "normal",
           "sticky_index": true,
           "sticky_collection": false,
-          "type_navigation_size": 17,
+          "type_navigation_size": 12,
           "type_navigation_style": true,
           "show_announcement": false,
           "announcement_text": "Free shipping and returns",
@@ -625,7 +625,7 @@
             "type": "image-hero",
             "settings": {
               "title": "It all starts with you!",
-              "title_size": 62,
+              "title_size": 40,
               "subheading": "Are you passionate about the mental and physical wellbeing of others? Join us on our mission to give everyone a better and healthier lifestyle...",
               "link": "shopify://products/donate-5",
               "link_text": "Donate here",
@@ -872,7 +872,9 @@
           "e770461d-1bbb-4949-b3cc-b6d1d731923e"
         ],
         "custom_css": [
-          "a.btn[href=\"/products/donate-5\"] {font-size: 60px; padding: 20px 50px;}"
+          "a.btn[href=\"/products/donate-5\"] {font-size: 60px; padding: 20px 40px;}",
+          "a.btn[href=\"/products/donate-5\"] {color: #c62828 !important;}",
+          "a.btn[href=\"/products/donate-5\"] {border-color: #c62828 !important;}"
         ],
         "settings": {
           "page_title_enable": false,
