@@ -554,7 +554,6 @@
       "password-header": {
         "type": "password-header",
         "settings": {
-          "logo": "",
           "desktop_logo_height": 100,
           "mobile_logo_height": 60
         }
@@ -568,8 +567,7 @@
           "newsletter_placeholder": "Email address",
           "newsletter_button_text": "Submit",
           "show_share_buttons": true,
-          "show_image": true,
-          "image": ""
+          "show_image": true
         }
       },
       "page-contact-template": {
@@ -872,6 +870,9 @@
           "rich_text_DMehVR",
           "image_row_yEzLJA",
           "e770461d-1bbb-4949-b3cc-b6d1d731923e"
+        ],
+        "custom_css": [
+          "a.btn[href=\"/products/donate-5\"] {font-size: 60px; padding: 20px 50px;}"
         ],
         "settings": {
           "page_title_enable": false,
