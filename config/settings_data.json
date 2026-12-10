@@ -872,9 +872,9 @@
           "e770461d-1bbb-4949-b3cc-b6d1d731923e"
         ],
         "custom_css": [
-          "a.btn[href=\"/products/donate-5\"] {font-size: 60px; padding: 20px 40px;}",
-          "a.btn[href=\"/products/donate-5\"] {color: #c62828 !important;}",
-          "a.btn[href=\"/products/donate-5\"] {border-color: #c62828 !important;}"
+          "#Slideshow-1599076724437 a.btn {font-size: 60px; padding: 20px 40px;}",
+          "#Slideshow-1599076724437 a.btn {color: #c62828 !important;}",
+          "#Slideshow-1599076724437 a.btn {border-color: #c62828 !important;}"
         ],
         "settings": {
           "page_title_enable": false,
